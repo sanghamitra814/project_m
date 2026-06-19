@@ -1,0 +1,1053 @@
+/* ==========================
+   Global Styling
+========================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fc;
+  min-height: 100vh;
+}
+
+/* ==========================
+   Navbar
+========================== */
+
+.navbar {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+/* ==========================
+   Subject Section
+========================== */
+
+.subject-container {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.subject-container h2 {
+  margin-bottom: 25px;
+  color: #1e293b;
+}
+
+.subject-container button {
+  width: 180px;
+  height: 100px;
+  margin: 10px;
+  border: none;
+  border-radius: 15px;
+  background: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.subject-container button:hover {
+  transform: translateY(-5px);
+  background: #2563eb;
+  color: white;
+}
+
+/* ==========================
+   Quiz Container
+========================== */
+
+.quiz-container {
+  width: 700px;
+  margin: 30px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.15);
+}
+
+.quiz-container h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #2563eb;
+}
+
+.quiz-container h3 {
+  margin-bottom: 20px;
+}
+
+/* ==========================
+   Option Buttons
+========================== */
+
+.option-btn {
+  width: 100%;
+  padding: 15px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.option-btn:hover {
+  background: #1d4ed8;
+}
+
+/* ==========================
+   Progress Bar
+========================== */
+
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #dbeafe;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #22c55e;
+  transition: width 0.4s ease;
+}
+
+/* ==========================
+   Timer
+========================== */
+
+.timer {
+  width: 250px;
+  margin: 15px auto;
+  text-align: center;
+  background: #fee2e2;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: bold;
+  color: #dc2626;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+}
+
+/* ==========================
+   Result Section
+========================== */
+
+.result-container {
+  width: 500px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.15);
+}
+
+.result-container h2 {
+  color: #16a34a;
+  margin-bottom: 15px;
+}
+
+.result-container h3 {
+  margin: 10px 0;
+}
+
+.result-container button {
+  margin-top: 15px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.result-container button:hover {
+  background: #1d4ed8;
+}
+
+/* ==========================
+   Dashboard
+========================== */
+
+.dashboard {
+  width: 600px;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+}
+
+.dashboard h2 {
+  text-align: center;
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+
+/* ==========================
+   History
+========================== */
+
+.history {
+  width: 600px;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+}
+
+.history h2 {
+  text-align: center;
+  color: #7c3aed;
+  margin-bottom: 15px;
+}
+
+.history hr {
+  margin: 10px 0;
+}
+
+/* ==========================
+   Footer
+========================== */
+
+.footer {
+  margin-top: 40px;
+  background: #111827;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* ==========================
+   Responsive Design
+========================== */
+
+@media (max-width: 768px) {
+
+  .quiz-container,
+  .dashboard,
+  .history,
+  .result-container {
+    width: 95%;
+  }
+
+  .subject-container button {
+    width: 140px;
+    height: 80px;
+    font-size: 15px;
+  }
+
+  .navbar {
+    font-size: 22px;
+  }
+}
+
+/* ==========================
+   Theme Toggle
+========================== */
+
+.theme-toggle {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  z-index: 100;
+  transition: 0.3s;
+}
+
+.theme-toggle:hover {
+  background: #1d4ed8;
+}
+
+/* ==========================
+   Navigation Buttons
+========================== */
+
+.nav-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 30px 0;
+  flex-wrap: wrap;
+}
+
+.nav-buttons button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #e0e7ff;
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-buttons button.active {
+  background: #2563eb;
+  color: white;
+}
+
+.nav-buttons button:hover {
+  transform: translateY(-2px);
+}
+
+/* ==========================
+   Difficulty Filter
+========================== */
+
+.difficulty-filter {
+  text-align: center;
+  margin: 20px 0;
+  padding: 15px;
+  background: #f0f9ff;
+  border-radius: 10px;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.filter-btn {
+  padding: 8px 15px;
+  border: 2px solid #2563eb;
+  border-radius: 10px;
+  background: white;
+  color: #2563eb;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.filter-btn.active {
+  background: #2563eb;
+  color: white;
+}
+
+.filter-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* ==========================
+   Quiz Enhancements
+========================== */
+
+.quiz-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.quiz-meta {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.difficulty-badge {
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.difficulty-badge.easy {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.difficulty-badge.medium {
+  background: #fed7aa;
+  color: #92400e;
+}
+
+.difficulty-badge.hard {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.bookmark-icon {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.bookmark-icon:hover {
+  transform: scale(1.2);
+}
+
+.bookmark-icon.bookmarked {
+  color: #f59e0b;
+}
+
+.options-container {
+  margin: 20px 0;
+}
+
+.quiz-progress {
+  margin-top: 20px;
+}
+
+/* ==========================
+   Analytics
+========================== */
+
+.analytics {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.analytics h2 {
+  text-align: center;
+  color: #2563eb;
+  margin-bottom: 30px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.stat-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.stat-card h3 {
+  color: #666;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.stat-value {
+  font-size: 32px;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+.chart-container {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.score-chart {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  height: 250px;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.bar {
+  width: 40px;
+  background: linear-gradient(180deg, #2563eb, #60a5fa);
+  border-radius: 5px 5px 0 0;
+  min-height: 10px;
+}
+
+/* ==========================
+   Leaderboard
+========================== */
+
+.leaderboard {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.leaderboard h2 {
+  text-align: center;
+  color: #2563eb;
+  margin-bottom: 30px;
+}
+
+.leaderboard-table {
+  margin-bottom: 20px;
+}
+
+.leaderboard-header {
+  display: grid;
+  grid-template-columns: 80px 1fr 100px 100px;
+  gap: 15px;
+  padding: 15px;
+  background: #f3f4f6;
+  border-radius: 10px;
+  font-weight: bold;
+  color: #374151;
+}
+
+.leaderboard-row {
+  display: grid;
+  grid-template-columns: 80px 1fr 100px 100px;
+  gap: 15px;
+  padding: 12px 15px;
+  border-bottom: 1px solid #e5e7eb;
+  align-items: center;
+}
+
+.leaderboard-row.top-1 {
+  background: #fef3c7;
+}
+
+.leaderboard-row.top-2 {
+  background: #f3f4f6;
+}
+
+.leaderboard-row.top-3 {
+  background: #fed7aa;
+}
+
+.col-rank {
+  font-weight: bold;
+}
+
+.col-subject {
+  color: #374151;
+}
+
+.col-score {
+  font-weight: bold;
+  color: #2563eb;
+}
+
+.leaderboard-stats {
+  background: #f9fafb;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.leaderboard-stats p {
+  margin: 5px 0;
+  color: #374151;
+}
+
+/* ==========================
+   Bookmarks
+========================== */
+
+.bookmarked {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.bookmarked h2 {
+  text-align: center;
+  color: #2563eb;
+  margin-bottom: 30px;
+}
+
+.bookmarks-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.bookmark-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.bookmark-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 15px;
+}
+
+.bookmark-header h4 {
+  color: #1f2937;
+  flex: 1;
+}
+
+.bookmark-difficulty {
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: bold;
+  background: #e0e7ff;
+  color: #2563eb;
+  white-space: nowrap;
+  margin-left: 10px;
+}
+
+.bookmark-options {
+  margin: 15px 0;
+}
+
+.bookmark-option {
+  padding: 8px;
+  margin: 5px 0;
+  background: #f3f4f6;
+  border-radius: 5px;
+  color: #374151;
+}
+
+.remove-btn {
+  width: 100%;
+  padding: 10px;
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.remove-btn:hover {
+  background: #fecaca;
+}
+
+.clear-all-btn {
+  display: block;
+  margin: 20px auto;
+  padding: 12px 30px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.clear-all-btn:hover {
+  background: #dc2626;
+}
+
+/* ==========================
+   Subject Performance
+========================== */
+
+.subject-performance {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.subject-performance h2 {
+  text-align: center;
+  color: #2563eb;
+  margin-bottom: 30px;
+}
+
+.performance-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.performance-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.performance-card h3 {
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+
+.performance-stat {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.performance-stat span {
+  color: #666;
+}
+
+.performance-stat strong {
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.performance-bar {
+  background: #e0e7ff;
+  height: 8px;
+  border-radius: 10px;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+.performance-bar .progress-fill {
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+}
+
+/* ==========================
+   Question Review
+========================== */
+
+.review-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.review-container h2 {
+  text-align: center;
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+.review-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.review-navigation button {
+  padding: 10px 15px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.review-navigation button:disabled {
+  background: #cbd5e1;
+  cursor: not-allowed;
+}
+
+.review-navigation button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.review-card {
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.review-card.correct {
+  background: #f0fdf4;
+  border: 2px solid #22c55e;
+}
+
+.review-card.incorrect {
+  background: #fef2f2;
+  border: 2px solid #ef4444;
+}
+
+.review-card h3 {
+  margin-bottom: 15px;
+  color: #1f2937;
+}
+
+.answer-section {
+  margin: 15px 0;
+  padding: 10px;
+  background: white;
+  border-radius: 8px;
+}
+
+.answer-section p {
+  margin: 8px 0;
+  color: #374151;
+}
+
+.correct-answer {
+  color: #16a34a !important;
+  font-weight: bold;
+}
+
+.wrong-answer {
+  color: #dc2626 !important;
+  font-weight: bold;
+}
+
+.options-review {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.option-review {
+  padding: 12px;
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.option-review.correct-option {
+  background: #dcfce7;
+  border-color: #22c55e;
+  font-weight: bold;
+  color: #166534;
+}
+
+.option-review.selected-wrong {
+  background: #fee2e2;
+  border-color: #ef4444;
+}
+
+.close-btn {
+  display: block;
+  margin: 20px auto;
+  padding: 12px 30px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.close-btn:hover {
+  background: #1d4ed8;
+}
+
+/* ==========================
+   Result Enhancements
+========================== */
+
+.result-score {
+  background: #f0f9ff;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.result-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  flex-direction: column;
+}
+
+.review-btn,
+.restart-btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.review-btn {
+  background: #7c3aed;
+}
+
+.review-btn:hover {
+  background: #6d28d9;
+}
+
+.restart-btn {
+  background: #2563eb;
+}
+
+.restart-btn:hover {
+  background: #1d4ed8;
+}
+
+/* ==========================
+   Dark Mode
+========================== */
+
+body.dark-mode {
+  background: #1f2937;
+  color: #e5e7eb;
+}
+
+body.dark-mode .navbar {
+  background: linear-gradient(135deg, #1e40af, #6d28d9);
+}
+
+body.dark-mode .subject-container button,
+body.dark-mode .quiz-container,
+body.dark-mode .result-container,
+body.dark-mode .dashboard,
+body.dark-mode .history,
+body.dark-mode .analytics,
+body.dark-mode .leaderboard,
+body.dark-mode .bookmarked,
+body.dark-mode .subject-performance,
+body.dark-mode .review-container,
+body.dark-mode .stat-card,
+body.dark-mode .bookmark-card,
+body.dark-mode .performance-card,
+body.dark-mode .chart-container {
+  background: #374151;
+  color: #e5e7eb;
+  border-color: #4b5563;
+}
+
+body.dark-mode .subject-container button:hover {
+  background: #3b82f6;
+  color: white;
+}
+
+body.dark-mode h2,
+body.dark-mode h3 {
+  color: #93c5fd;
+}
+
+body.dark-mode .option-btn {
+  background: #3b82f6;
+  color: white;
+}
+
+body.dark-mode .option-btn:hover {
+  background: #2563eb;
+}
+
+body.dark-mode .difficulty-filter {
+  background: #4b5563;
+}
+
+body.dark-mode .filter-btn {
+  background: #374151;
+  color: #93c5fd;
+  border-color: #3b82f6;
+}
+
+body.dark-mode .filter-btn.active {
+  background: #3b82f6;
+  color: white;
+}
+
+body.dark-mode .timer {
+  background: #5f0c1a;
+  color: #fca5a5;
+}
+
+body.dark-mode .footer {
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+body.dark-mode .nav-buttons button {
+  background: #4b5563;
+  color: #93c5fd;
+}
+
+body.dark-mode .nav-buttons button.active {
+  background: #3b82f6;
+  color: white;
+}
+
+/* ==========================
+   Responsive Design Mobile
+========================== */
+
+@media (max-width: 768px) {
+  .quiz-container,
+  .dashboard,
+  .history,
+  .result-container,
+  .analytics,
+  .leaderboard,
+  .bookmarked,
+  .subject-performance,
+  .review-container {
+    width: 95%;
+  }
+
+  .subject-container button {
+    width: 140px;
+    height: 80px;
+    font-size: 15px;
+  }
+
+  .navbar {
+    font-size: 22px;
+  }
+
+  .theme-toggle {
+    top: 70px;
+    right: 10px;
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .leaderboard-header,
+  .leaderboard-row {
+    grid-template-columns: 60px 1fr 80px 80px;
+    font-size: 14px;
+  }
+
+  .bookmarks-list {
+    grid-template-columns: 1fr;
+  }
+
+  .performance-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .review-navigation {
+    flex-direction: column;
+  }
+
+  .nav-buttons {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .nav-buttons button {
+    width: 100%;
+  }
+}
